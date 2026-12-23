@@ -1,0 +1,10 @@
+CASE MEMO (fictional; written by an agent, not yet reviewed)
+
+1. Invoice INV-2024-0913 is for $186,000.00 against PO-48812.
+2. Goods receipt GR-30177 records 220 of the 600 units ordered.
+3. The vendor's bank account was changed on 2024-05-06.
+4. The change took place 10 days before the invoice date.
+5. The verification field in the bank-change log is blank.
+6. The reason recorded for the change is "Vendor email request".
+7. The new account is also used by an employee.
+8. The invoice is payable within 30 days.

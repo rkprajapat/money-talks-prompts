@@ -1,0 +1,42 @@
+FIVE RECORDS FOR ONE CASE (all fictional)
+
+(1) VENDOR MASTER RECORD
+Vendor ID: V-2207
+Name: Larkfield Industrial Pumps Ltd
+Vendor since: 2019-02-11
+Phone on file: 555-0142
+Payment terms: Net 30
+Bank account on file: ending 7731 (updated 2024-05-06)
+
+(2) PURCHASE ORDER
+PO number: PO-48812
+Vendor: V-2207
+Order date: 2024-03-28
+Item: Circulation pump, model CP-40
+Quantity: 600, unit price $310.00
+Order value: $186,000.00
+
+(3) GOODS RECEIPT
+Receipt number: GR-30177
+PO ref: PO-48812
+Receipt date: 2024-04-22
+quantity received 220, value $68,200.00
+
+(4) INVOICE
+Invoice number: INV-2024-0913
+Vendor: Larkfield Industrial Pumps Ltd
+Invoice date: 2024-05-09
+PO ref: PO-48812
+Circulation pump CP-40, quantity 600 at $310.00, amount $186,000.00
+Total due: $186,000.00
+Due date: 2024-06-08
+Please pay to our new bank account ending 7731.
+
+(5) BANK-CHANGE LOG
+Vendor: V-2207
+Date: 2024-05-06
+Old account: ending 4410
+New account: ending 7731
+Changed by: AP clerk 14
+Reason: Vendor email request
+Verification: (blank)

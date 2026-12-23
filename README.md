@@ -1,12 +1,19 @@
 # Money Talks: prompts and scripts
 
-The prompts and scripts from the book *Money Talks: Detecting Fraud, Corruption and Procurement Risk with Data Analytics and AI*, grouped by chapter. There are 30 prompts, ready to copy into an AI assistant, and the scripts behind the code examples.
+The prompts and scripts from the book *Money Talks: Detecting Fraud, Corruption and Procurement Risk with Data Analytics and AI*, grouped by chapter. There are 30 prompts, ready to copy into an AI assistant, the scripts behind the code examples, a practice dataset and sample documents.
+
+| Folder | Contents |
+|---|---|
+| [prompts](prompts) | All 30 prompts, one file per chapter |
+| [data](data) | The GlobalCorp practice dataset as CSV files, with a guide to the tables |
+| [samples](samples) | Fictional contracts, invoices and records to paste into the prompts that need one |
+| [scripts](scripts) | Python and SQL behind the book's code examples |
 
 ## How to use the prompts
 
-1. Start with [Generate the dataset](prompts/chapter-1.md). It asks for a script that builds the GlobalCorp practice dataset, which the labs in Chapters 2 to 9 use. To skip that step, run the ready-made script below.
+1. Start with [Generate the dataset](prompts/chapter-1.md). It asks for a script that builds the GlobalCorp practice dataset, which the labs in Chapters 2 to 9 use. To skip that step, use the ready-made files in [data](data).
 2. Open a chapter file, copy a prompt and paste it into your AI assistant.
-3. Some prompts expect you to paste a document or table, or to continue from the prompt before them in the same conversation.
+3. Some prompts expect you to paste a document or table ([samples](samples) has fictional ones), or to continue from the prompt before them in the same conversation.
 
 Use fictional data only. Do not paste real vendor, employee or bank data into a tool your company has not approved. Answers vary between assistants and between runs, so check any code, query or figure before you rely on it.
 
@@ -19,7 +26,7 @@ pip install -r requirements.txt
 python3 scripts/chapter-1/generate_dataset.py
 ```
 
-The first script creates the practice data in a `data` folder. Run it before the others.
+The practice data is already in the `data` folder, so the second command is optional. It rebuilds the same files.
 
 | Chapter | Script | What it does |
 |---|---|---|
@@ -74,3 +81,7 @@ The book shows shortened code. These scripts contain the same code with the miss
 | 9 | [Draft a monitoring plan](prompts/chapter-9.md) | Monthly checklist with metrics and owners |
 | 9 | [Prepare for a skeptical sponsor](prompts/chapter-9.md) | Role-play a CFO's questions |
 | 9 | [Write an outcome-code list](prompts/chapter-9.md) | Eight closing codes usable as labels |
+
+## Found a problem?
+
+Open an issue in this repository and say which chapter and prompt or script it concerns.

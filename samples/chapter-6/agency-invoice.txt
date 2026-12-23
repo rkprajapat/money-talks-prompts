@@ -1,0 +1,12 @@
+INVOICE (fictional)
+Harbor & Finch Creative
+Invoice number: HF-0324
+Invoice date: April 2, 2024
+Bill to: GlobalCorp, Marketing
+
+Line 1: Monthly retainer, March 2024 - $8,000.00
+Line 2: Creative Director, additional hours, 30 hrs @ $185.00 - $5,550.00
+Line 3: Rush production surcharge - $1,200.00
+
+Total due: $14,750.00
+Payment terms: 30 days

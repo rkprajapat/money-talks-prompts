@@ -1,0 +1,7 @@
+Tables (SQLite). Dates are text in the form YYYY-MM-DD. Amounts are in U.S. dollars.
+
+invoices: invoice_id, vendor_id, po_id (blank if there is no purchase order), invoice_number, amount, invoice_date
+vendors: vendor_id, vendor_name, country, tax_id, bank_account, created_by (employee ID), created_date, category
+approvals: invoice_id, approver_id (employee ID), approval_date
+
+invoices.vendor_id links to vendors.vendor_id. approvals.invoice_id links to invoices.invoice_id.
