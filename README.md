@@ -1,5 +1,7 @@
 # Money Talks: Detecting Fraud, Corruption and Procurement Risk with Data Analytics and AI
 
+By Roopak Prajapat
+
 This is the companion repository for the book. Use it to try the book's examples yourself. It has 30 prompts, ready to copy into an AI assistant, the scripts behind the code examples, a practice dataset and sample documents.
 
 | Folder | Contents |
@@ -138,6 +140,6 @@ Open an issue in this repository and say which chapter and prompt or script it c
 | The `scripts` and `tests` folders and `requirements.txt` | [MIT](LICENSE) | Use, change and share the code, and keep the copyright notice |
 | Everything else: prompts, data, samples and guides | [CC BY 4.0](LICENSE-CONTENT) | Use, change and share it, including commercially, if you give credit and say what you changed |
 
-To give credit, write: "From the companion repository for *Money Talks: Detecting Fraud, Corruption and Procurement Risk with Data Analytics and AI*, https://github.com/rkprajapat/money-talks-prompts, CC BY 4.0."
+To give credit, write: "From the companion repository for *Money Talks: Detecting Fraud, Corruption and Procurement Risk with Data Analytics and AI* by Roopak Prajapat, https://github.com/rkprajapat/money-talks-prompts, CC BY 4.0."
 
 These licenses cover this repository only. They do not cover the text or figures of the book.
