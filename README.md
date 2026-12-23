@@ -1,14 +1,44 @@
-# Money Talks: prompts
+# Money Talks: prompts and scripts
 
-The prompts from the book *Money Talks: Detecting Fraud, Corruption and Procurement Risk with Data Analytics and AI*, ready to copy into an AI assistant. There are 30, grouped by chapter.
+The prompts and scripts from the book *Money Talks: Detecting Fraud, Corruption and Procurement Risk with Data Analytics and AI*, grouped by chapter. There are 30 prompts, ready to copy into an AI assistant, and the scripts behind the code examples.
 
-## How to use them
+## How to use the prompts
 
-1. Start with [Generate the dataset](prompts/chapter-1.md). It asks for a script that builds the GlobalCorp practice dataset, which the labs in Chapters 2 to 9 use.
+1. Start with [Generate the dataset](prompts/chapter-1.md). It asks for a script that builds the GlobalCorp practice dataset, which the labs in Chapters 2 to 9 use. To skip that step, run the ready-made script below.
 2. Open a chapter file, copy a prompt and paste it into your AI assistant.
 3. Some prompts expect you to paste a document or table, or to continue from the prompt before them in the same conversation.
 
 Use fictional data only. Do not paste real vendor, employee or bank data into a tool your company has not approved. Answers vary between assistants and between runs, so check any code, query or figure before you rely on it.
+
+## Scripts
+
+You need Python 3.9 or later. From the top folder of this repository:
+
+```text
+pip install -r requirements.txt
+python3 scripts/chapter-1/generate_dataset.py
+```
+
+The first script creates the practice data in a `data` folder. Run it before the others.
+
+| Chapter | Script | What it does |
+|---|---|---|
+| 1 | [generate_dataset.py](scripts/chapter-1/generate_dataset.py) | Builds the GlobalCorp dataset (8 tables) and `answer_key.csv`, then checks them |
+| 3 | [find_duplicate_invoices.py](scripts/chapter-3/find_duplicate_invoices.py) | Lists likely duplicate invoices |
+| 3 | [vendor_quality_checks.sql](scripts/chapter-3/vendor_quality_checks.sql) | Five checks on the vendor master |
+| 4 | [find_unusual_vendors.py](scripts/chapter-4/find_unusual_vendors.py) | Flags unusual vendors with k-means and Isolation Forest |
+| 6 | [just_under_limit_sqlite.sql](scripts/chapter-6/just_under_limit_sqlite.sql) | Finds vendors with many invoices just under $10,000 ([PostgreSQL version](scripts/chapter-6/just_under_limit_postgresql.sql), as printed in the book) |
+| 6 | [approved_own_vendor.sql](scripts/chapter-6/approved_own_vendor.sql) | Finds people who approved invoices from vendors they created |
+
+Run a `.sql` file on the practice data with SQLite, which comes with Python:
+
+```text
+python3 scripts/run_sql.py scripts/chapter-3/vendor_quality_checks.sql
+```
+
+An empty result can be correct: the practice data has no failures for the vendor checks and no one who approved their own vendor. Keep `answer_key.csv` closed until you have tried to find the problems yourself. It lists some cases by invoice and others by vendor.
+
+The book shows shortened code. These scripts contain the same code with the missing parts filled in. Your assistant's version will look different.
 
 ## Prompts
 
