@@ -1,6 +1,6 @@
-# Money Talks: prompts and scripts
+# Money Talks: Detecting Fraud, Corruption and Procurement Risk with Data Analytics and AI
 
-The prompts and scripts from the book *Money Talks: Detecting Fraud, Corruption and Procurement Risk with Data Analytics and AI*, grouped by chapter. There are 30 prompts, ready to copy into an AI assistant, the scripts behind the code examples, a practice dataset and sample documents.
+This is the companion repository for the book. Use it to try the book's examples yourself. It has 30 prompts, ready to copy into an AI assistant, the scripts behind the code examples, a practice dataset and sample documents.
 
 | Folder | Contents |
 |---|---|
@@ -9,6 +9,22 @@ The prompts and scripts from the book *Money Talks: Detecting Fraud, Corruption 
 | [samples](samples) | Fictional contracts, invoices and records to paste into the prompts that need one |
 | [scripts](scripts) | Python and SQL behind the book's code examples |
 | [tests](tests) | Checks for the Chapter 6 contract query and the Chapter 7 agent |
+
+## The book
+
+*Money Talks* shows how to find fraud, corruption and costly errors in procure-to-pay, the process a company uses to buy and pay for things. It is for compliance, audit and risk professionals, the data and IT people who work with them, and procurement and finance leaders. You do not need to program to read it or to use the prompts.
+
+| Chapter | Title | In this repository |
+|---|---|---|
+| 1 | Introduction | [Prompts](prompts/chapter-1.md), [dataset script](scripts/chapter-1), [practice data](data) |
+| 2 | Understanding the Procure-to-Pay Process | [Prompts](prompts/chapter-2.md) |
+| 3 | Data Analytics for Risk Detection | [Prompts](prompts/chapter-3.md), [scripts](scripts/chapter-3) |
+| 4 | Machine Learning for Risk Detection | [Prompts](prompts/chapter-4.md), [script](scripts/chapter-4), [sample](samples/chapter-4) |
+| 5 | Supervised Machine Learning | [Prompts](prompts/chapter-5.md) |
+| 6 | Generative AI: Words and Numbers Together | [Prompts](prompts/chapter-6.md), [queries](scripts/chapter-6), [samples](samples/chapter-6) |
+| 7 | Agentic AI: From Alerts to Investigations | [Prompts](prompts/chapter-7.md), [agent](scripts/chapter-7), [samples](samples/chapter-7) |
+| 8 | Data Privacy, Security and Ethical AI | [Prompts](prompts/chapter-8.md) |
+| 9 | Implementing Risk Detection in the Procure-to-Pay Process | [Prompts](prompts/chapter-9.md) |
 
 ## How to use the prompts
 
@@ -70,6 +86,10 @@ The agent sends the records it looks up to the AI service, so use it only with t
 
 To test the scripts after changing them, run `python3 -m unittest discover tests`.
 
+### Use the scripts on your own data
+
+The scripts are written for the practice data. To adapt one, work on a copy of your data, inside your company's own systems and with permission to use it. Change the file and column names to match yours, and adjust the limits, such as the 30-day window for duplicates. Then run it on a period where you already know of some problems, and check that it finds them. A flag is a reason to look at a record. It does not prove fraud.
+
 The book shows shortened code. These scripts contain the same code with the missing parts filled in. Your assistant's version will look different.
 
 ## Prompts
@@ -118,6 +138,6 @@ Open an issue in this repository and say which chapter and prompt or script it c
 | The `scripts` and `tests` folders and `requirements.txt` | [MIT](LICENSE) | Use, change and share the code, and keep the copyright notice |
 | Everything else: prompts, data, samples and guides | [CC BY 4.0](LICENSE-CONTENT) | Use, change and share it, including commercially, if you give credit and say what you changed |
 
-To give credit, write: "From the *Money Talks* companion repository, https://github.com/rkprajapat/money-talks-prompts, CC BY 4.0."
+To give credit, write: "From the companion repository for *Money Talks: Detecting Fraud, Corruption and Procurement Risk with Data Analytics and AI*, https://github.com/rkprajapat/money-talks-prompts, CC BY 4.0."
 
 These licenses cover this repository only. They do not cover the text or figures of the book.
