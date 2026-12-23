@@ -19,10 +19,12 @@ Use fictional data only. Do not paste real vendor, employee or bank data into a 
 
 ## Scripts
 
-You need Python 3.9 or later. From the top folder of this repository:
+**New to Python?** Follow [How to install Python and run the scripts](INSTALL-PYTHON.md), a step-by-step guide for Windows and Mac.
+
+You need Python 3.9 or later. On Windows, type `python` where the commands below say `python3`. From the top folder of this repository:
 
 ```text
-pip install -r requirements.txt
+python3 -m pip install -r requirements.txt
 python3 scripts/chapter-1/generate_dataset.py
 ```
 
