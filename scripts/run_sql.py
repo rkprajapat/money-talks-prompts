@@ -8,7 +8,9 @@ from pathlib import Path
 
 import pandas as pd
 
-DATA = Path(__file__).resolve().parents[1] / "data"
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / "data"
+CONTRACT_TERMS = ROOT / "samples" / "chapter-6" / "contract_terms.csv"
 
 if len(sys.argv) != 2:
     sys.exit(__doc__)
@@ -17,7 +19,7 @@ if not tables:
     sys.exit("No data found. Run scripts/chapter-1/generate_dataset.py first.")
 
 db = sqlite3.connect(":memory:")
-for table in tables:
+for table in tables + [CONTRACT_TERMS]:
     pd.read_csv(table).to_sql(table.stem, db, index=False)
 
 for query in Path(sys.argv[1]).read_text().split(";"):

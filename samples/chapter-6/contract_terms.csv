@@ -1,0 +1,9 @@
+contract_id,vendor_id,max_over_order_percent,po_required,over_order_quote,po_quote,confidence
+C-101,V0107,5,yes,No invoice may exceed the value of its purchase order by more than five percent (5%) without a signed change order.,Invoices that do not state a purchase order number will be returned unpaid.,high
+C-102,V0140,10,yes,The Supplier may invoice up to ten percent (10%) above the order value to cover material costs.,Every invoice must quote a valid purchase order.,high
+C-103,V0252,5,yes,Invoiced amounts shall not exceed the order value by more than 5%.,The Buyer pays only against a purchase order.,high
+C-104,V0262,5,yes,Invoices may not exceed the order by more than five percent (5%).,"A purchase order is required, except for urgent freight confirmed by email.",low
+C-105,V0303,0,yes,Prices are fixed. The invoice shall equal the order value.,"No purchase order, no payment.",high
+C-106,V0094,5,no,Invoices may exceed the order value by up to five percent (5%).,,high
+C-107,V0437,5,yes,The invoice may not exceed the order by more than five percent (5%).,All invoices must carry a purchase order number.,high
+C-108,V0152,5,yes,Invoiced amounts shall not exceed the order value by more than 5%.,The Buyer pays only against a purchase order.,high

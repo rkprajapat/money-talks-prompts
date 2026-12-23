@@ -8,6 +8,7 @@ The prompts and scripts from the book *Money Talks: Detecting Fraud, Corruption 
 | [data](data) | The GlobalCorp practice dataset as CSV files, with a guide to the tables |
 | [samples](samples) | Fictional contracts, invoices and records to paste into the prompts that need one |
 | [scripts](scripts) | Python and SQL behind the book's code examples |
+| [tests](tests) | Checks for the Chapter 6 contract query and the Chapter 7 agent |
 
 ## How to use the prompts
 
@@ -37,7 +38,9 @@ The practice data is already in the `data` folder, so the second command is opti
 | 3 | [vendor_quality_checks.sql](scripts/chapter-3/vendor_quality_checks.sql) | Five checks on the vendor master |
 | 4 | [find_unusual_vendors.py](scripts/chapter-4/find_unusual_vendors.py) | Flags unusual vendors with k-means and Isolation Forest |
 | 6 | [just_under_limit_sqlite.sql](scripts/chapter-6/just_under_limit_sqlite.sql) | Finds vendors with many invoices just under $10,000 ([PostgreSQL version](scripts/chapter-6/just_under_limit_postgresql.sql), as printed in the book) |
+| 6 | [contract_breaches.sql](scripts/chapter-6/contract_breaches.sql) | Lists high-risk invoices that broke their contract terms, with the clause |
 | 6 | [approved_own_vendor.sql](scripts/chapter-6/approved_own_vendor.sql) | Finds people who approved invoices from vendors they created |
+| 7 | [bank_change_agent.py](scripts/chapter-7/bank_change_agent.py) | A small read-only agent that gathers evidence on a payment and drafts a case memo |
 
 Run a `.sql` file on the practice data with SQLite, which comes with Python:
 
@@ -46,6 +49,26 @@ python3 scripts/run_sql.py scripts/chapter-3/vendor_quality_checks.sql
 ```
 
 An empty result can be correct: the practice data has no failures for the vendor checks and no one who approved their own vendor. Keep `answer_key.csv` closed until you have tried to find the problems yourself. It lists some cases by invoice and others by vendor.
+
+### Run the bank-change agent
+
+The agent in Chapter 7 looks into one payment made around the time of a vendor's bank change. Try it without an AI account first. This prints the instruction and the evidence, ready to paste into a chat assistant:
+
+```text
+python3 scripts/chapter-7/bank_change_agent.py P09224 --evidence
+```
+
+To let the agent choose its own steps, you need Python 3.10 or later and a Claude API key from https://platform.claude.com. Each run costs money.
+
+1. Install the library: `python3 -m pip install anthropic`
+2. Give the script your key. A key works like a password that is billed to you, so never write it in a file you share. Type the line for your computer, with your own key in place of `your-key`. It lasts until you close that window.
+   - Mac (Terminal): `export ANTHROPIC_API_KEY="your-key"`
+   - Windows (PowerShell): `$env:ANTHROPIC_API_KEY="your-key"`
+3. In the same window, run the command above without `--evidence`.
+
+The agent sends the records it looks up to the AI service, so use it only with the practice data. It can read the CSV files and nothing else, and it stops after 12 steps. It saves the instruction, every lookup, every reply status and the memo in a new `agent-log` file for each run. The memo is a draft for a person to check.
+
+To test the scripts after changing them, run `python3 -m unittest discover tests`.
 
 The book shows shortened code. These scripts contain the same code with the missing parts filled in. Your assistant's version will look different.
 
@@ -92,7 +115,7 @@ Open an issue in this repository and say which chapter and prompt or script it c
 
 | What | License | In short |
 |---|---|---|
-| The `scripts` folder and `requirements.txt` | [MIT](LICENSE) | Use, change and share the code, and keep the copyright notice |
+| The `scripts` and `tests` folders and `requirements.txt` | [MIT](LICENSE) | Use, change and share the code, and keep the copyright notice |
 | Everything else: prompts, data, samples and guides | [CC BY 4.0](LICENSE-CONTENT) | Use, change and share it, including commercially, if you give credit and say what you changed |
 
 To give credit, write: "From the *Money Talks* companion repository, https://github.com/rkprajapat/money-talks-prompts, CC BY 4.0."
