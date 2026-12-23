@@ -87,3 +87,14 @@ The book shows shortened code. These scripts contain the same code with the miss
 ## Found a problem?
 
 Open an issue in this repository and say which chapter and prompt or script it concerns.
+
+## License
+
+| What | License | In short |
+|---|---|---|
+| The `scripts` folder and `requirements.txt` | [MIT](LICENSE) | Use, change and share the code, and keep the copyright notice |
+| Everything else: prompts, data, samples and guides | [CC BY 4.0](LICENSE-CONTENT) | Use, change and share it, including commercially, if you give credit and say what you changed |
+
+To give credit, write: "From the *Money Talks* companion repository, https://github.com/rkprajapat/money-talks-prompts, CC BY 4.0."
+
+These licenses cover this repository only. They do not cover the text or figures of the book.
